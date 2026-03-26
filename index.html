@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sweet Shop</title>
+    <link rel="stylesheet" href="sweet-shop-style.css" />
+  </head>
+
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Sweet Shop</h1>
+        <p>
+          Velkommen til vores slikbutik <br />
+          Besøg os på Firskovsvej 18, 2800 <br />
+          – eller shop her i mellemtiden
+        </p>
+        <p id="statusText">Tjekker åbningstid...</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Åbningstider</h2>
+      <p>12:00 - 22:00</p>
+      <p id="timeText"></p>
+    </section>
+
+    <section>
+      <h2>Produkter</h2>
+      <button id="showAllBtn">Vis alle</button>
+      <button id="cheapBtn">Billige</button>
+      <button id="inStockBtn">På lager</button>
+    </section>
+
+    <section id="productContainer"></section>
+
+    <section>
+      <h2>Kurv</h2>
+      <div id="cartContainer"></div>
+      <p id="cartTotal">Total: 0 kr.</p>
+      <button id="clearCartBtn">Tøm kurv</button>
+    </section>
+
+    <script src="sweet-shop.js"></script>
+  </body>
+</html>
