@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f5fbff"/>
+  <ellipse cx="450" cy="720" rx="210" ry="42" fill="#dbeafe"/>
+  <rect x="300" y="260" width="300" height="380" rx="50" fill="#7dd3fc" stroke="#38bdf8" stroke-width="10"/>
+  <rect x="330" y="220" width="240" height="70" rx="28" fill="#bae6fd"/>
+  <rect x="350" y="340" width="200" height="170" rx="24" fill="#ecfeff"/>
+  <circle cx="420" cy="425" r="40" fill="#f472b6"/>
+  <circle cx="485" cy="395" r="34" fill="#facc15"/>
+  <circle cx="500" cy="455" r="28" fill="#34d399"/>
+  <circle cx="390" cy="480" r="24" fill="#a78bfa"/>
+  <path d="M450 170 C420 120, 360 110, 340 155 C320 200, 360 230, 450 260 C540 230, 580 200, 560 155 C540 110, 480 120, 450 170z" fill="#ef4444"/>
+  <text x="450" y="790" text-anchor="middle" font-family="Verdana" font-size="58" fill="#0f172a" font-weight="bold">Pick n Mix</text>
+</svg>

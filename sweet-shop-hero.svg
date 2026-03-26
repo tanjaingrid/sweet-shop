@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#fff7fb"/>
+      <stop offset="100%" stop-color="#fff1f6"/>
+    </linearGradient>
+    <radialGradient id="pinkCandy" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#ffd1e8"/>
+      <stop offset="100%" stop-color="#ff5fa2"/>
+    </radialGradient>
+    <radialGradient id="blueCandy" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#c9f2ff"/>
+      <stop offset="100%" stop-color="#39bdf8"/>
+    </radialGradient>
+    <radialGradient id="yellowCandy" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#fff2a8"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </radialGradient>
+    <radialGradient id="greenCandy" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#d9ffcf"/>
+      <stop offset="100%" stop-color="#5bd66f"/>
+    </radialGradient>
+    <linearGradient id="licorice" x1="0" x2="1">
+      <stop offset="0%" stop-color="#222"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="700" fill="url(#bg)"/>
+
+  <!-- scattered candy dots -->
+  <g opacity="0.9">
+    <circle cx="70" cy="60" r="8" fill="#ff77aa"/>
+    <circle cx="180" cy="95" r="6" fill="#7dd3fc"/>
+    <circle cx="310" cy="55" r="7" fill="#facc15"/>
+    <circle cx="520" cy="100" r="5" fill="#34d399"/>
+    <circle cx="700" cy="70" r="8" fill="#fb7185"/>
+    <circle cx="980" cy="85" r="6" fill="#60a5fa"/>
+    <circle cx="1130" cy="60" r="7" fill="#f472b6"/>
+    <circle cx="1280" cy="95" r="6" fill="#f59e0b"/>
+    <circle cx="90" cy="620" r="8" fill="#84cc16"/>
+    <circle cx="250" cy="655" r="6" fill="#f97316"/>
+    <circle cx="410" cy="615" r="7" fill="#ec4899"/>
+    <circle cx="630" cy="645" r="8" fill="#22c55e"/>
+    <circle cx="820" cy="630" r="6" fill="#38bdf8"/>
+    <circle cx="1020" cy="645" r="7" fill="#f43f5e"/>
+    <circle cx="1190" cy="620" r="8" fill="#facc15"/>
+    <circle cx="1320" cy="655" r="6" fill="#8b5cf6"/>
+  </g>
+
+  <!-- marshmallow twists -->
+  <g transform="translate(120,530) rotate(-18)" filter="url(#shadow)">
+    <rect x="0" y="0" width="260" height="72" rx="36" fill="#fff"/>
+    <path d="M0 18 C45 0, 85 0, 130 18 C175 36, 215 36, 260 18 L260 54 C215 72, 175 72, 130 54 C85 36, 45 36, 0 54 Z" fill="#f9a8d4"/>
+    <path d="M0 30 C45 12, 85 12, 130 30 C175 48, 215 48, 260 30 L260 42 C215 60, 175 60, 130 42 C85 24, 45 24, 0 42 Z" fill="#93c5fd"/>
+    <path d="M0 42 C45 24, 85 24, 130 42 C175 60, 215 60, 260 42 L260 54 C215 72, 175 72, 130 54 C85 36, 45 36, 0 54 Z" fill="#fde68a"/>
+  </g>
+
+  <!-- candy cane left -->
+  <g transform="translate(60,140)" filter="url(#shadow)">
+    <path d="M0 0 C0 -70, 95 -75, 110 -10 C118 22, 104 55, 75 85 L75 360 L25 360 L25 70 C53 50, 67 34, 67 10 C67 -18, 34 -21, 26 5 Z" fill="#fff"/>
+    <path d="M13 7 L51 0 C59 18, 60 36, 53 52 L25 59 C34 41, 31 24, 13 7 Z" fill="#f472b6"/>
+    <rect x="25" y="90" width="50" height="30" fill="#f472b6"/>
+    <rect x="25" y="150" width="50" height="30" fill="#f472b6"/>
+    <rect x="25" y="210" width="50" height="30" fill="#f472b6"/>
+    <rect x="25" y="270" width="50" height="30" fill="#f472b6"/>
+  </g>
+
+  <!-- candy cane right -->
+  <g transform="translate(1240,145) scale(-1,1)" filter="url(#shadow)">
+    <path d="M0 0 C0 -70, 95 -75, 110 -10 C118 22, 104 55, 75 85 L75 360 L25 360 L25 70 C53 50, 67 34, 67 10 C67 -18, 34 -21, 26 5 Z" fill="#fff"/>
+    <path d="M13 7 L51 0 C59 18, 60 36, 53 52 L25 59 C34 41, 31 24, 13 7 Z" fill="#f472b6"/>
+    <rect x="25" y="90" width="50" height="30" fill="#f472b6"/>
+    <rect x="25" y="150" width="50" height="30" fill="#f472b6"/>
+    <rect x="25" y="210" width="50" height="30" fill="#f472b6"/>
+    <rect x="25" y="270" width="50" height="30" fill="#f472b6"/>
+  </g>
+
+  <!-- lollipops -->
+  <g filter="url(#shadow)">
+    <rect x="610" y="180" width="26" height="210" rx="13" fill="#fff"/>
+    <circle cx="623" cy="150" r="95" fill="#fff"/>
+    <path d="M623 55
+             A95 95 0 1 1 547 213
+             A70 70 0 1 0 623 80
+             A45 45 0 1 1 588 164
+             A20 20 0 1 0 623 130" fill="none" stroke="#f472b6" stroke-width="22"/>
+    <path d="M623 55
+             A95 95 0 0 1 708 113
+             A70 70 0 0 0 623 80
+             A45 45 0 0 1 667 121
+             A20 20 0 0 1 642 148" fill="none" stroke="#7dd3fc" stroke-width="22"/>
+    <path d="M708 113
+             A95 95 0 0 1 687 215
+             A70 70 0 0 0 689 148
+             A45 45 0 0 1 638 192
+             A20 20 0 0 1 615 165" fill="none" stroke="#fde68a" stroke-width="22"/>
+    <path d="M687 215
+             A95 95 0 0 1 572 231
+             A70 70 0 0 0 615 220
+             A45 45 0 0 1 574 177
+             A20 20 0 0 1 600 152" fill="none" stroke="#86efac" stroke-width="22"/>
+  </g>
+
+  <g transform="translate(220,40)" filter="url(#shadow)">
+    <rect x="610" y="180" width="26" height="210" rx="13" fill="#fff"/>
+    <circle cx="623" cy="150" r="88" fill="#fff"/>
+    <path d="M623 62
+             A88 88 0 1 1 555 205
+             A64 64 0 1 0 623 92
+             A40 40 0 1 1 590 160
+             A18 18 0 1 0 623 132" fill="none" stroke="#7dd3fc" stroke-width="20"/>
+    <path d="M623 62
+             A88 88 0 0 1 700 116
+             A64 64 0 0 0 623 92
+             A40 40 0 0 1 662 125
+             A18 18 0 0 1 640 148" fill="none" stroke="#f472b6" stroke-width="20"/>
+    <path d="M700 116
+             A88 88 0 0 1 680 206
+             A64 64 0 0 0 682 148
+             A40 40 0 0 1 638 188
+             A18 18 0 0 1 616 164" fill="none" stroke="#fde68a" stroke-width="20"/>
+  </g>
+
+  <!-- gummy bears -->
+  <g filter="url(#shadow)">
+    <g transform="translate(280,280)">
+      <circle cx="30" cy="28" r="18" fill="url(#blueCandy)"/>
+      <circle cx="78" cy="28" r="18" fill="url(#blueCandy)"/>
+      <ellipse cx="54" cy="60" rx="42" ry="50" fill="url(#blueCandy)"/>
+      <circle cx="28" cy="106" r="17" fill="url(#blueCandy)"/>
+      <circle cx="80" cy="106" r="17" fill="url(#blueCandy)"/>
+      <ellipse cx="54" cy="82" rx="22" ry="16" fill="#ffffff66"/>
+    </g>
+    <g transform="translate(950,420)">
+      <circle cx="30" cy="28" r="18" fill="url(#greenCandy)"/>
+      <circle cx="78" cy="28" r="18" fill="url(#greenCandy)"/>
+      <ellipse cx="54" cy="60" rx="42" ry="50" fill="url(#greenCandy)"/>
+      <circle cx="28" cy="106" r="17" fill="url(#greenCandy)"/>
+      <circle cx="80" cy="106" r="17" fill="url(#greenCandy)"/>
+      <ellipse cx="54" cy="82" rx="22" ry="16" fill="#ffffff66"/>
+    </g>
+    <g transform="translate(430,300)">
+      <circle cx="30" cy="28" r="18" fill="url(#pinkCandy)"/>
+      <circle cx="78" cy="28" r="18" fill="url(#pinkCandy)"/>
+      <ellipse cx="54" cy="60" rx="42" ry="50" fill="url(#pinkCandy)"/>
+      <circle cx="28" cy="106" r="17" fill="url(#pinkCandy)"/>
+      <circle cx="80" cy="106" r="17" fill="url(#pinkCandy)"/>
+      <ellipse cx="54" cy="82" rx="22" ry="16" fill="#ffffff66"/>
+    </g>
+  </g>
+
+  <!-- licorice wheels -->
+  <g filter="url(#shadow)">
+    <circle cx="720" cy="380" r="66" fill="url(#licorice)"/>
+    <circle cx="720" cy="380" r="42" fill="none" stroke="#4b5563" stroke-width="8"/>
+    <circle cx="720" cy="380" r="20" fill="none" stroke="#6b7280" stroke-width="6"/>
+
+    <circle cx="620" cy="520" r="78" fill="url(#licorice)"/>
+    <circle cx="620" cy="520" r="48" fill="none" stroke="#4b5563" stroke-width="9"/>
+    <circle cx="620" cy="520" r="23" fill="none" stroke="#6b7280" stroke-width="6"/>
+
+    <circle cx="800" cy="540" r="70" fill="url(#licorice)"/>
+    <circle cx="800" cy="540" r="43" fill="none" stroke="#4b5563" stroke-width="9"/>
+    <circle cx="800" cy="540" r="20" fill="none" stroke="#6b7280" stroke-width="6"/>
+  </g>
+
+  <!-- licorice sticks -->
+  <g transform="translate(870,440) rotate(-8)" filter="url(#shadow)">
+    <rect x="0" y="0" width="170" height="40" rx="20" fill="url(#licorice)"/>
+    <circle cx="28" cy="20" r="13" fill="#fca5a5"/>
+    <circle cx="28" cy="20" r="6" fill="#fff"/>
+    <rect x="32" y="0" width="12" height="40" fill="#ef4444"/>
+
+    <rect x="40" y="65" width="170" height="40" rx="20" fill="url(#licorice)"/>
+    <circle cx="68" cy="85" r="13" fill="#fca5a5"/>
+    <circle cx="68" cy="85" r="6" fill="#fff"/>
+    <rect x="72" y="65" width="12" height="40" fill="#ef4444"/>
+  </g>
+
+  <!-- gummy rings -->
+  <g filter="url(#shadow)">
+    <ellipse cx="290" cy="520" rx="85" ry="58" fill="url(#yellowCandy)"/>
+    <ellipse cx="290" cy="520" rx="42" ry="24" fill="url(#bg)"/>
+    <ellipse cx="1190" cy="500" rx="85" ry="58" fill="url(#yellowCandy)"/>
+    <ellipse cx="1190" cy="500" rx="42" ry="24" fill="url(#bg)"/>
+  </g>
+
+  <!-- round sprinkled candies -->
+  <g filter="url(#shadow)">
+    <circle cx="225" cy="470" r="36" fill="#f9a8d4"/>
+    <circle cx="225" cy="470" r="28" fill="none" stroke="#fef08a" stroke-width="8" stroke-dasharray="2 10"/>
+    <circle cx="1030" cy="410" r="34" fill="#fde68a"/>
+    <circle cx="1030" cy="410" r="26" fill="none" stroke="#f472b6" stroke-width="8" stroke-dasharray="2 10"/>
+    <circle cx="1030" cy="575" r="34" fill="#c4b5fd"/>
+    <circle cx="1030" cy="575" r="26" fill="none" stroke="#34d399" stroke-width="8" stroke-dasharray="2 10"/>
+  </g>
+
+  <!-- jelly beans -->
+  <g filter="url(#shadow)">
+    <ellipse cx="160" cy="310" rx="22" ry="15" fill="#fb7185"/>
+    <ellipse cx="210" cy="265" rx="22" ry="15" fill="#84cc16"/>
+    <ellipse cx="1060" cy="260" rx="22" ry="15" fill="#60a5fa"/>
+    <ellipse cx="1110" cy="300" rx="22" ry="15" fill="#ef4444"/>
+    <ellipse cx="910" cy="620" rx="22" ry="15" fill="#f59e0b"/>
+    <ellipse cx="980" cy="635" rx="22" ry="15" fill="#22c55e"/>
+    <ellipse cx="460" cy="610" rx="22" ry="15" fill="#38bdf8"/>
+    <ellipse cx="520" cy="640" rx="22" ry="15" fill="#f43f5e"/>
+    <ellipse cx="570" cy="620" rx="22" ry="15" fill="#facc15"/>
+    <ellipse cx="1180" cy="610" rx="22" ry="15" fill="#7dd3fc"/>
+  </g>
+</svg>

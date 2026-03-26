@@ -1,0 +1,71 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+/* når butikken er åben */
+body.open {
+  background-color: #fff8f0;
+  color: black;
+}
+
+/* når butikken er lukket */
+body.closed {
+  background-color: #222;
+  color: white;
+}
+
+.hero {
+  height: 300px;
+
+  background-image: url("sweet-shop-hero.svg");
+  background-size: cover; /* så det fylder hele området */
+  background-position: center; /* centrerer billedet */
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 30px;
+
+  color: white;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5); /* mørkt overlay */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.hero img {
+  width: 200px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.product-card img {
+  width: 100px;
+}
+
+.cart-item {
+  border-bottom: 1px solid gray;
+  padding: 5px 0;
+}
+
+.stock-yes {
+  color: green;
+}
+
+.stock-no {
+  color: red;
+}

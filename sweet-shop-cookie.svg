@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#fff9f2"/>
+  <circle cx="450" cy="450" r="260" fill="#ffb347"/>
+  <circle cx="450" cy="450" r="220" fill="#ffcc80"/>
+  <circle cx="370" cy="360" r="38" fill="#8b5e3c"/>
+  <circle cx="520" cy="340" r="34" fill="#8b5e3c"/>
+  <circle cx="560" cy="430" r="42" fill="#8b5e3c"/>
+  <circle cx="340" cy="500" r="36" fill="#8b5e3c"/>
+  <circle cx="470" cy="560" r="40" fill="#8b5e3c"/>
+  <circle cx="620" cy="530" r="32" fill="#8b5e3c"/>
+  <text x="450" y="780" text-anchor="middle" font-family="Verdana" font-size="58" fill="#8b5e3c" font-weight="bold">Cookie Special</text>
+</svg>

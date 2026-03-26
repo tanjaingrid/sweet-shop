@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f9f5ff"/>
+
+  <!-- Bag -->
+  <rect x="250" y="200" width="400" height="500" rx="40" fill="#7c3aed"/>
+  <rect x="280" y="180" width="340" height="60" rx="20" fill="#a78bfa"/>
+
+  <!-- Label -->
+  <rect x="300" y="300" width="300" height="120" rx="30" fill="#facc15"/>
+  <text x="450" y="375" text-anchor="middle" font-family="Verdana" font-size="60" fill="#000" font-weight="bold">LAKRIDS</text>
+
+  <!-- Licorice spirals -->
+  <circle cx="380" cy="520" r="50" fill="#111"/>
+  <circle cx="380" cy="520" r="30" fill="none" stroke="#444" stroke-width="6"/>
+
+  <circle cx="520" cy="520" r="50" fill="#111"/>
+  <circle cx="520" cy="520" r="30" fill="none" stroke="#444" stroke-width="6"/>
+
+  <circle cx="450" cy="600" r="50" fill="#111"/>
+  <circle cx="450" cy="600" r="30" fill="none" stroke="#444" stroke-width="6"/>
+
+  <!-- Candy decorations -->
+  <circle cx="200" cy="300" r="20" fill="#f472b6"/>
+  <circle cx="700" cy="300" r="20" fill="#34d399"/>
+  <circle cx="200" cy="700" r="20" fill="#facc15"/>
+  <circle cx="700" cy="700" r="20" fill="#60a5fa"/>
+</svg>
